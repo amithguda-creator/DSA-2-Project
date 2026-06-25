@@ -1,0 +1,99 @@
+MAVEN PROJECT
+Maven is a build automated tool which will automate the task like compiling, debugging, testing,  Packaging, deploying etc
+
+packaging--This step will create a Zip file of entire source code
+For console applications, JAR File will be created(Java archive)
+
+For web applications WAR File will be created(Web Archive)
+
+Each Maven Project will be controlled by a single XML file called as  POM(Project Object Model)
+
+
+pom.xml
+1)Every maven project contains a single pom.xml file.
+2)It contains project information, Dependencies, Plugins etc
+  Dependencies means Jar files will be automatically downloaded and added to the project from mvn Repository.
+Note: Without maven jar files must be added manually to the project.
+3)pom.xml contains three mandatory fields 
+I) Group Id-It represents company domain name
+ii) Artifact Id- It represents the project name
+iii)Version- 
+
+A default package will be created  with the name groupid.artifactid
+ex:- Group id is com.example 
+   artifactid is demoproject
+  then the package is com.example.demoproject
+
+orm(object relational mapping)
+
+it is defined as mapping between oops & RDBMS
+
+OOPS          RDBMS
+-----------------
+class         table
+attributes    fields/ columns
+objects       records/tuples/rows
+
+JPA(JAVA persistence API ) is a java standard to implement ORM.
+
+where persistence means permanent
+
+note: table creation/ alternation will be automatically done.
+-------------------------
+Advantages of springboot
+-Auto dependency
+-Auto configuration
+-Embedded server(tomcat is inbuilt)
+
+the by default port number of tomcat - 8080
+Note: if you add spring data jpa dependency to the project then you must update database
+configurtions properties in application.properties file otherwise it will throw error.
+
+create database project;
+use project;
+show tables;
+select * from table_name;
+-----------------------------------
+02-06-2026
+-------------------
+Annotation: @ [class,interface, method, property]
+@Entity: it represents class (will be converted to table), class level annotation
+
+@Table: it is used to mention table name, if you don't mention table name will be as class name. Class level annotation
+
+@Id : It is used to represent one of the properties int he class as primary key (unique + not null). property level annotation
+
+@coulmn: It is used to mention column name, column size, null or not null, unique or not unique etc, property level annotation.
+
+Note: if you don't mention column name  then column name will be same as property name.
+
+right
+
+constraints (condtions):
+                 
+               UNIQUE    NULL
+----------------------------
+Primary key     YES      NO
+Unique          YES      YES
+not null        NO       NO
+
+name
+length
+nullable=(true/flase)
+nullable=false
+nullable=true
+
+unique(true/false)
+unique(true (unique)
+unique=false (not unique ) : default
+
+note: ddl-auto (data definition language)
+
+DDL mean create, alter, drop
+ddl-auto=create
+ddl-auto=update
+direct means which database that is correctly being used : postgre sql
+
+show-sql: the queries will be displayed in the console.
+
+
